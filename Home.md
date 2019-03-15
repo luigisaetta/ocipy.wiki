@@ -1,1 +1,11 @@
 Welcome to the ocipy wiki!
+
+The scripts contained in this set are examples on how to use Oracle OCI Python SDK, for the commons operations done on Oracle OCI Infrastructure (OCI for short)
+- start/stop VM (compute instance)
+- upload a file in the Object Storage
+- list files in a bucket
+
+for the official docs of the SDK: 
+https://oracle-cloud-infrastructure-python-sdk.readthedocs.io/en/latest/index.html#
+
+
