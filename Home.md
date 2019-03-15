@@ -8,4 +8,8 @@ The scripts contained in this set are examples on how to use Oracle OCI Python S
 for the official docs of the SDK: 
 https://oracle-cloud-infrastructure-python-sdk.readthedocs.io/en/latest/index.html#
 
+for local installation of OCI PY SDK:
+https://oracle-cloud-infrastructure-python-sdk.readthedocs.io/en/latest/installation.html
+
+
 
