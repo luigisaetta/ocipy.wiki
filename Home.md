@@ -1,4 +1,4 @@
-Welcome to the ocipy wiki!
+Welcome to the **ocipy** wiki!
 
 The scripts contained in this set are examples on how to use Oracle OCI Python SDK, for the common operations done on Oracle OCI Infrastructure (OCI for short)
 - start/stop VM (compute instance)
