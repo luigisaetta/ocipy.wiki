@@ -12,5 +12,8 @@ https://oracle-cloud-infrastructure-python-sdk.readthedocs.io/en/latest/index.ht
 for local installation of OCI PY SDK:
 https://oracle-cloud-infrastructure-python-sdk.readthedocs.io/en/latest/installation.html
 
+Installing OCI Python SDK is easy:
+pip install oci
+
 
 
