@@ -4,6 +4,7 @@ The scripts contained in this set are examples on how to use Oracle OCI Python S
 - start/stop VM (compute instance)
 - upload a file in the Object Storage
 - list files in a bucket
+- start/stop ADWC
 
 for the official docs of the SDK: 
 https://oracle-cloud-infrastructure-python-sdk.readthedocs.io/en/latest/index.html#
